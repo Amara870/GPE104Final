@@ -100,15 +100,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: KARs_License_-_Sticker_436_0
+      name: KARs_License_-_Sticker_436
       rect:
         serializedVersion: 2
-        x: 5
-        y: 5
-        width: 110
-        height: 110
+        x: 4
+        y: 10
+        width: 112
+        height: 107
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -121,11 +121,77 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Spik
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 65
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9096d824f417f84b98aa03225d8d32f
+      internalID: -16706574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spike
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 62
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af69be3b9ccd8cf45819b7803a2244df
+      internalID: 1871512913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KARs_License_-_Sticker_436_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 85
+        width: 38
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd4e15033dac6446a2e5b71a511b04f
+      internalID: -1637595672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d70b53ccb50a1c445b31bd9d8c5ea26e
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +201,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      KARs_License_-_Sticker_436_0: 4977199089774183194
+      KARs_License_-_Sticker_436: 4977199089774183194
+      KARs_License_-_Sticker_436_0: -1637595672
+      Spik: -16706574
+      Spike: 1871512913
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
