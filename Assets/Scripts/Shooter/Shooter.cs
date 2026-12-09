@@ -15,4 +15,6 @@ public abstract class Shooter : MonoBehaviour
     }
 
     public abstract void Shoot();
+
+    public abstract void Spike();
 }

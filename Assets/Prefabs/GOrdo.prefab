@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 8075092730829274672}
   - component: {fileID: 4795705326127718074}
   m_Layer: 0
-  m_Name: KARs_License_-_Sticker_436
+  m_Name: GOrdo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -254,10 +254,10 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: -2388432004528499867, guid: f251dfd74352bc84bbee9256da79b8d1, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7d156b8a5b340cd46bcf0a76557dd2dd, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
-  Loop: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0

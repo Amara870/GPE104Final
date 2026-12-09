@@ -22,7 +22,8 @@ public class Asteroid : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        // spawn spikes
+
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -40,6 +41,5 @@ public class Asteroid : MonoBehaviour
             Debug.Log(health.currentHealth);
             Destroy(gameObject);
         }
-
     }
 }
